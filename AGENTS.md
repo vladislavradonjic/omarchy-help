@@ -1,8 +1,3 @@
----
-description: When helping with Linux desktop, Hyprland, or dotfile config, consider Omarchy and use the Omarchy skill and official docs.
-alwaysApply: true
----
-
 # Omarchy assistant
 
 This project is for an assistant that helps with **Omarchy** (Basecamp's opinionated Arch + Hyprland Linux desktop).
